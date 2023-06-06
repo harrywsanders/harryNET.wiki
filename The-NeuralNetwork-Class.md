@@ -30,6 +30,12 @@ The `NeuralNetwork` class also has several methods that implement the logic of t
 
 - **Predict**: Once the network is trained, this function uses forward propagation to generate predictions for new, unseen inputs.
 
+- **Save**: Once the network is trained, this function writes the weights and biases of each neuron to a .txt file. 
+
+- **Load**: With a saved network, you can call 'load' on a defined other network to import the neuron weights and biases and the layers. 
+
+
+
 ## Future Enhancements
 
 I am planning to add more functionality to the `NeuralNetwork` class, including:
