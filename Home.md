@@ -26,7 +26,7 @@ There's still a lot to do! Here's a checklist of my upcoming objectives:
 - [ ] Extend the current architecture to support **convolutional and pooling layers**.
 - [ ] Develop a **hyperparameter tuning mechanism**.
 - [ ] Evaluate the network's performance on **various datasets**.
-- [ ] Implement a method for **saving and loading** trained models.
+- [x] Implement a method for **saving and loading** trained models.
 - [ ] Create a **visualization tool** for analyzing the network's progress.
 
 This project is a thrilling journey through the intricacies of neural networks and the power of C++. Thanks for taking the time to explore this wiki– stay tuned for updates!
